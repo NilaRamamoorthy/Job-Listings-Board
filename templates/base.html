@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Job Board</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container" style="max-width: 800px; margin: auto; padding: 20px;">
+        <nav>
+            <h2>🔥 Job Listings</h2>
+            <hr>
+        </nav>
+
+        {% block content %}{% endblock %}
+
+        <footer>
+            <hr>
+            <p style="text-align: center;">&copy; 2025 Job Board</p>
+        </footer>
+    </div>
+</body>
+</html>
